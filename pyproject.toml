@@ -1,0 +1,17 @@
+[project]
+name = "black-myth-wukong-software-2026"
+version = "0.3.0"
+description = "Sample preset printer for Black Myth Wukong"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+black-myth-wukong-software-2026 = "black_myth_wukong_software_2026.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# x7u3-72a8
