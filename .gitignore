@@ -1,0 +1,8 @@
+# grdf-94959c
+bin/
+*.log
+dist/
+*.out
+.DS_Store
+tmp/
+# scux-91a9
