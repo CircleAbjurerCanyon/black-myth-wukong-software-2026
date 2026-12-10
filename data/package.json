@@ -1,0 +1,15 @@
+{
+  "build": "grdf-94959c",
+  "stack": [
+    "typescript",
+    "bash",
+    "go"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 427,
+  "rev": "ebp3-9a7d"
+}
